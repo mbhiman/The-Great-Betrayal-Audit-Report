@@ -34,6 +34,11 @@
   --color-chalk-soft:     #C8C7C0;
   --color-chalk-muted:    #787874;
   --color-chalk-faint:    #404040;
+  /* Slightly transparent chalk for long-form dark prose */
+  --color-chalk-body:     rgba(240, 239, 232, 0.85);
+
+  /* Navy emphasis on dark backgrounds (tables, inline stats) */
+  --color-navy-on-dark:   #6666FF;
 
   --color-critical:       #C8000A;
   --color-critical-bg:    rgba(200,0,10,0.06);

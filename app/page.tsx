@@ -40,7 +40,7 @@ export default function Home() {
             </p>
             <p>
               Indian soldiers were deployed at altitudes above 14,000 feet in{" "}
-              <strong className="font-semibold text-[--color-crimson]">
+              <strong className="font-semibold text-crimson">
                 canvas shoes and summer uniforms
               </strong>{" "}
               against a fully-equipped, battle-hardened People&apos;s Liberation
@@ -132,7 +132,7 @@ export default function Home() {
         {/* ──────────────────────────────────────────────────── */}
         <section
           id="narrative"
-          className="bg-[--color-paper-alt] dark:bg-[--color-dark-surface] py-16"
+          className="bg-paper-raised dark:bg-void-raised py-16"
         >
           <div className="max-w-4xl mx-auto px-4 sm:px-6">
             <SectionHeader
@@ -171,7 +171,7 @@ export default function Home() {
                 <em>kalawa</em> (Hindu red thread) on his wrist when captured —
                 suggesting a deliberate attempt to establish a false Hindu
                 identity for the attacker.{" "}
-                <span className="text-[11px] font-[family-name:var(--font-mono)] text-[--color-subtle] dark:text-[--color-dark-muted]">
+                <span className="text-[11px] font-[family-name:var(--font-mono)] text-ink-faint dark:text-chalk-muted">
                   [Alleged — sourced from Rakesh Maria&apos;s memoir; disputed]
                 </span>
               </p>
@@ -220,7 +220,7 @@ export default function Home() {
                 Most explicitly: in 2017, senior lawyer and Congress leader
                 Kapil Sibal, appearing before the Supreme Court on behalf of
                 one of the petitioners, formally requested that the hearing be{" "}
-                <strong className="font-semibold text-[--color-crimson]">
+                <strong className="font-semibold text-crimson">
                   deferred until after the 2019 general elections.
                 </strong>{" "}
                 His stated reason was political sensitivity. The message to
@@ -324,7 +324,7 @@ export default function Home() {
               domestic security paper — over decades was a national security
               failure with direct economic consequences. It became one of the
               documented justifications advanced for the 2016 Demonetization.{" "}
-              <span className="text-[11px] font-[family-name:var(--font-mono)] text-[--color-subtle] dark:text-[--color-dark-muted]">
+              <span className="text-[11px] font-[family-name:var(--font-mono)] text-ink-faint dark:text-chalk-muted">
                 [Supply chain overlap documented; direct ISI operational link is
                 assessed intelligence, not proven in open court]
               </span>
@@ -332,10 +332,10 @@ export default function Home() {
           </FailureCard>
 
           <div className="mt-2">
-            <h3 className="font-[family-name:var(--font-display)] font-bold text-[22px] mb-2 text-[--color-ink] dark:text-[--color-dark-text]">
+            <h3 className="font-[family-name:var(--font-display)] font-bold text-[22px] mb-2 text-ink dark:text-chalk">
               The Mega-Scam Decade (2004–2014)
             </h3>
-            <p className="text-[14px] text-[--color-muted] dark:text-[--color-dark-muted] mb-2">
+            <p className="text-[14px] text-ink-muted dark:text-chalk-muted mb-2">
               CAG-confirmed losses, Supreme Court orders, and ministerial
               imprisonments — not opposition allegations.
             </p>
@@ -348,7 +348,7 @@ export default function Home() {
         {/* ──────────────────────────────────────────────────── */}
         <section
           id="dignity"
-          className="bg-[--color-paper-alt] dark:bg-[--color-dark-surface] py-16"
+          className="bg-paper-raised dark:bg-void-raised py-16"
         >
           <div className="max-w-4xl mx-auto px-4 sm:px-6">
             <SectionHeader
@@ -366,7 +366,7 @@ export default function Home() {
             >
               <p>
                 By 2014, approximately{" "}
-                <strong className="font-semibold text-[--color-crimson]">
+                <strong className="font-semibold text-crimson">
                   550 million Indians
                 </strong>{" "}
                 — nearly half the population — still practised open defecation.
@@ -405,7 +405,7 @@ export default function Home() {
               </p>
               <p>
                 Today, India processes over{" "}
-                <strong className="font-semibold text-[--color-navy] dark:text-[#6666FF]">
+                <strong className="font-semibold text-navy dark:text-navy-on-dark">
                   46% of the world&apos;s real-time digital transactions.
                 </strong>{" "}
                 UPI processes over 14 billion transactions monthly. The small
@@ -448,7 +448,7 @@ export default function Home() {
               L.K. Advani were jailed without trial under MISA. The press faced
               pre-publication censorship. And in the programme that represents
               the Emergency&apos;s darkest chapter:{" "}
-              <strong className="font-semibold text-[--color-crimson]">
+              <strong className="font-semibold text-crimson">
                 approximately 8 million forced sterilizations
               </strong>{" "}
               were carried out under Sanjay Gandhi&apos;s direction, with coercive
@@ -468,7 +468,7 @@ export default function Home() {
               Following Prime Minister Indira Gandhi&apos;s assassination on 31
               October 1984, mobs descended on Sikh-majority neighbourhoods
               across Delhi and other cities. Over four days, between{" "}
-              <strong className="font-semibold text-[--color-crimson]">
+              <strong className="font-semibold text-crimson">
                 3,000 and 8,000 Sikhs were killed
               </strong>{" "}
               — men burned alive, women assaulted, Gurdwaras destroyed. The
@@ -542,7 +542,7 @@ export default function Home() {
         {/* ──────────────────────────────────────────────────── */}
         <section
           id="verdict"
-          className="bg-[--color-paper-alt] dark:bg-[--color-dark-surface] py-16"
+          className="bg-paper-raised dark:bg-void-raised py-16"
         >
           <div className="max-w-5xl mx-auto px-4 sm:px-6">
             <SectionHeader
@@ -554,14 +554,14 @@ export default function Home() {
             <ComparisonTable />
 
             {/* Conclusion */}
-            <div className="mt-16 border-t-4 border-[--color-saffron] pt-10">
-              <h2 className="font-[family-name:var(--font-display)] font-black text-[clamp(28px,5vw,44px)] leading-tight text-[--color-ink] dark:text-[--color-dark-text] mb-6">
+            <div className="mt-16 border-t-4 border-saffron pt-10">
+              <h2 className="font-[family-name:var(--font-display)] font-black text-[clamp(28px,5vw,44px)] leading-tight text-ink dark:text-chalk mb-6">
                 What Was Betrayed.
                 <br />
-                <span className="text-[--color-saffron]">What Was Reclaimed.</span>
+                <span className="text-saffron">What Was Reclaimed.</span>
               </h2>
 
-              <div className="space-y-4 text-[15px] leading-[1.8] text-[--color-ink-soft] dark:text-[rgba(240,239,232,0.85)] max-w-3xl">
+              <div className="space-y-4 text-[15px] leading-[1.8] text-ink-soft dark:text-chalk-body max-w-3xl">
                 <p>
                   The arc of this document is not about political parties. It is
                   about power and its consequences. For six decades, the majority
@@ -589,20 +589,20 @@ export default function Home() {
                   people who live within its borders — not to those outside it who
                   judge whether it deserves their approval.
                 </p>
-                <p className="font-[family-name:var(--font-display)] font-bold text-[18px] text-[--color-ink] dark:text-[--color-dark-text] mt-2">
+                <p className="font-[family-name:var(--font-display)] font-bold text-[18px] text-ink dark:text-chalk mt-2">
                   That is not a revolutionary idea. It is the minimum.
                 </p>
               </div>
 
               {/* Footer disclaimer */}
               <div className="
-                mt-12 p-4 rounded-[--radius-md]
-                border border-[--color-border] dark:border-[--color-dark-border]
-                bg-white/50 dark:bg-[--color-dark-card]/50
+                mt-12 p-4 rounded-md
+                border border-border-medium dark:border-border-dk-light
+                bg-white/50 dark:bg-void-card/50
                 font-[family-name:var(--font-mono)] text-[11px] leading-[1.8]
-                text-[--color-muted] dark:text-[--color-dark-muted]
+                text-ink-muted dark:text-chalk-muted
               ">
-                <strong className="text-[--color-ink] dark:text-[--color-dark-text] uppercase tracking-widest text-[10px]">
+                <strong className="text-ink dark:text-chalk uppercase tracking-widest text-[10px]">
                   Note on sourcing:
                 </strong>{" "}
                 All claims without footnote markers are from primary sources:
@@ -612,7 +612,7 @@ export default function Home() {
                 link is assessed intelligence, not proven in open court.
                 <br />
                 <br />
-                <strong className="text-[--color-ink] dark:text-[--color-dark-text] uppercase tracking-widest text-[10px]">
+                <strong className="text-ink dark:text-chalk uppercase tracking-widest text-[10px]">
                   Primary sources:
                 </strong>{" "}
                 Justice Shah Commission Report (1978) · CAG Reports 2008–2013 ·
@@ -634,10 +634,10 @@ export default function Home() {
             <div className="t3" />
           </div>
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-            <p className="font-[family-name:var(--font-mono)] text-[11px] text-[--color-subtle] dark:text-[--color-dark-muted] uppercase tracking-widest">
+            <p className="font-[family-name:var(--font-mono)] text-[11px] text-ink-faint dark:text-chalk-muted uppercase tracking-widest">
               India Governance Audit · 1947–2014 · Public Interest Document
             </p>
-            <p className="font-[family-name:var(--font-mono)] text-[11px] text-[--color-subtle] dark:text-[--color-dark-muted]">
+            <p className="font-[family-name:var(--font-mono)] text-[11px] text-ink-faint dark:text-chalk-muted">
               Built with Next.js · Tailwind CSS v4
             </p>
           </div>

@@ -29,19 +29,19 @@ function ScamCard({ s, index }: { s: typeof SCAMS[number]; index: number }) {
       className={`scam-card ${vis ? "visible" : ""}`}
       style={{ transitionDelay: vis ? `${index * 70}ms` : "0ms" }}
     >
-      <div className="font-[family-name:var(--font-display)] font-black text-[28px] leading-none text-[--color-crimson]">
+      <div className="font-[family-name:var(--font-display)] font-black text-[28px] leading-none text-crimson">
         {s.amount}
       </div>
-      <div className="font-[family-name:var(--font-mono)] text-[9px] uppercase tracking-widest text-[--color-saffron] mt-1">
+      <div className="font-[family-name:var(--font-mono)] text-[9px] uppercase tracking-widest text-saffron mt-1">
         {s.year}
       </div>
-      <div className="font-[family-name:var(--font-display)] font-bold text-[15px] mt-2 text-[--color-ink] dark:text-[--color-chalk]">
+      <div className="font-[family-name:var(--font-display)] font-bold text-[15px] mt-2 text-ink dark:text-chalk">
         {s.name}
       </div>
-      <p className="text-[12.5px] leading-relaxed text-[--color-ink-muted] dark:text-[--color-chalk-muted] mt-1.5">
+      <p className="text-[12.5px] leading-relaxed text-ink-muted dark:text-chalk-muted mt-1.5">
         {s.desc}
       </p>
-      <div className="mt-3 pt-2.5 border-t border-[--color-border-light] dark:border-[--color-border-dk-light] font-[family-name:var(--font-mono)] text-[9px] uppercase tracking-widest text-[--color-ink-faint] dark:text-[--color-chalk-faint]">
+      <div className="mt-3 pt-2.5 border-t border-border-light dark:border-border-dk-light font-[family-name:var(--font-mono)] text-[9px] uppercase tracking-widest text-ink-faint dark:text-chalk-faint">
         Source: {s.source}
       </div>
     </div>

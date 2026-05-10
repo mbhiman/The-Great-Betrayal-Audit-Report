@@ -34,10 +34,10 @@ export function Navbar() {
 
         {/* Logo */}
         <a href="#top" className="flex flex-col leading-none group no-underline">
-          <span className="font-[family-name:var(--font-mono)] text-[9px] tracking-[0.18em] uppercase text-[--color-ink-faint] dark:text-[--color-chalk-faint]">
+          <span className="font-[family-name:var(--font-mono)] text-[9px] tracking-[0.18em] uppercase text-ink-faint dark:text-chalk-faint">
             Audit Report
           </span>
-          <span className="font-[family-name:var(--font-display)] font-black text-[18px] leading-tight text-[--color-ink] dark:text-[--color-chalk] group-hover:text-[--color-saffron] transition-colors duration-150">
+          <span className="font-[family-name:var(--font-display)] font-black text-[18px] leading-tight text-ink dark:text-chalk group-hover:text-saffron transition-colors duration-150">
             The Great Betrayal
           </span>
         </a>
@@ -65,7 +65,7 @@ export function Navbar() {
               <span
                 key={i}
                 className={`
-                  block h-[1.5px] bg-[--color-ink] dark:bg-[--color-chalk]
+                  block h-[1.5px] bg-ink dark:bg-chalk
                   transition-all duration-200
                   ${i === 0 ? menuOpen ? "w-5 rotate-45 translate-y-[6.5px]" : "w-5" : ""}
                   ${i === 1 ? menuOpen ? "w-0 opacity-0" : "w-4" : ""}
@@ -81,10 +81,10 @@ export function Navbar() {
       <div className={`
         lg:hidden overflow-hidden transition-all duration-300
         ${menuOpen
-          ? "max-h-80 border-t border-[--color-border-light] dark:border-[--color-border-dk-light]"
+          ? "max-h-80 border-t border-border-light dark:border-border-dk-light"
           : "max-h-0"
         }
-        bg-[--color-paper] dark:bg-[--color-void-raised]
+        bg-paper dark:bg-void-raised
       `}>
         <nav className="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-1">
           {NAV_LINKS.map((l) => (

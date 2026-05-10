@@ -55,11 +55,11 @@ export function Hero() {
         </div>
 
         <div className={`exec-summary max-w-2xl ${vis} ${mounted ? "anim-fade-up d-600" : ""}`}>
-          <p className="text-[15px] leading-relaxed text-[--color-ink-soft] dark:text-[--color-chalk-soft]">
+          <p className="text-[15px] leading-relaxed text-ink-soft dark:text-chalk-soft">
             This document does not seek balance for its own sake. Where failures
             are documented, they are named without euphemism. The standard
             applied is simple:{" "}
-            <strong className="font-semibold text-[--color-ink] dark:text-[--color-chalk]">
+            <strong className="font-semibold text-ink dark:text-chalk">
               did the government serve the people, protect the nation, and honor
               the Constitution?
             </strong>{" "}
