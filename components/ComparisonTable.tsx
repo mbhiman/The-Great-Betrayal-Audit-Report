@@ -12,7 +12,7 @@ const ROWS = [
 export function ComparisonTable() {
   return (
     <div className="mt-6 overflow-x-auto cmp-wrap">
-      <table className="w-full min-w-[640px] border-collapse">
+      <table className="table-fixed w-full min-w-[640px] border-collapse">
         <thead>
           <tr>
             <th className="cmp-th-base cmp-th-domain">Domain</th>

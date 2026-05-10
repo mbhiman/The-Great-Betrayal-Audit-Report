@@ -1,1 +1,74 @@
-node_modules/
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+Thumbs.db
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# coverage
+/coverage
+
+# cache
+.cache/
+.turbo/
+
+# editor folders
+.vscode/
+.idea/
+
+# cursor
+.cursor/
+
+# local history
+.history/
+
+# temporary files
+*.tmp
+*.temp
+
+# package manager locks (keep ONLY the one you use)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+# bun.lockb
+
+# uploads / generated assets (optional)
+# /public/uploads
+# /generated
+
+# testing
+/playwright-report/
+/test-results/
+
+# eslint cache
+.eslintcache
+
+# stylelint cache
+.stylelintcache
